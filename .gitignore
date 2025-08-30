@@ -1,0 +1,25 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ignore virtual environments
+.venv/
+env/
+venv/
+
+# Ignore temp/backup files
+*.tmp
+*.bak
+
+# Ignore sensitive config files
+1. Project Setup and Data Ingestion/Config/db_config.py
+1. Project Setup and Data Ingestion/Config/db_config_local.py
+
